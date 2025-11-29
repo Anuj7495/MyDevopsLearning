@@ -2,3 +2,8 @@ creating git report
 editing in master branch
 change in master branch
 editing in feature branch
+
+
+Amazing now our repo is online with github. 
+
+thanks Buddy for helping
