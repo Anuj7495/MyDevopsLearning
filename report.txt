@@ -1,2 +1,4 @@
 creating git report
 editing in master branch
+change in master branch
+editing in feature branch
